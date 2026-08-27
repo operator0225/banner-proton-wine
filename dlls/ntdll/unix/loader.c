@@ -90,6 +90,7 @@
 #include "winnls.h"
 #include "winioctl.h"
 #include "winternl.h"
+#include "locale_private.h"
 #include "unix_private.h"
 #include "wine/list.h"
 #include "ntsyscalls.h"
